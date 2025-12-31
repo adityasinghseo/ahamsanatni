@@ -1,0 +1,42 @@
+/* =========================================
+   WOOCOMMERCE CHECKOUT PAGE TITLE
+   ========================================= */
+
+/* Checkout Page Title - Match Cart/Shop Layout */
+body.woocommerce-checkout .entry-header {
+    max-width: 1400px !important;
+    margin: 0 auto 50px !important;
+    padding: 0 40px !important;
+    text-align: left !important;
+}
+
+body.woocommerce-checkout .entry-title {
+    font-family: var(--font-heading) !important;
+    font-size: 2.5rem !important;
+    color: var(--primary-green) !important;
+    margin-bottom: 20px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Decorative Divider Below Title */
+body.woocommerce-checkout .entry-header::after {
+    content: '' !important;
+    display: block !important;
+    width: 80px !important;
+    height: 3px !important;
+    background: var(--gold-accent) !important;
+    margin: 20px 0 0 !important;
+    border-radius: 2px !important;
+}
+
+/* Mobile: Match container padding */
+@media (max-width: 992px) {
+    body.woocommerce-checkout .entry-header {
+        padding: 0 20px !important;
+    }
+
+    body.woocommerce-checkout .entry-title {
+        font-size: 2rem !important;
+    }
+}

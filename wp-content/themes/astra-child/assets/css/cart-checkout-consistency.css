@@ -1,0 +1,84 @@
+/* =========================================
+   CART & CHECKOUT: HEADER/FOOTER CONSISTENCY FIX
+   ========================================= */
+
+/* Lock Header Logo Size Globally - Desktop */
+body.woocommerce-cart .site-header .custom-logo,
+body.woocommerce-checkout .site-header .custom-logo,
+body.woocommerce-cart .custom-global-header .logo img,
+body.woocommerce-checkout .custom-global-header .logo img {
+    height: 90px !important;
+    width: auto !important;
+}
+
+/* Lock Header Logo Size - Mobile */
+@media (max-width: 992px) {
+
+    body.woocommerce-cart .mobile-logo,
+    body.woocommerce-checkout .mobile-logo,
+    body.woocommerce-cart .site-header .custom-logo,
+    body.woocommerce-checkout .site-header .custom-logo,
+    body.woocommerce-cart .custom-global-header .logo img,
+    body.woocommerce-checkout .custom-global-header .logo img {
+        height: 40px !important;
+        width: auto !important;
+    }
+
+    /* Lock Mobile Header Height */
+    body.woocommerce-cart .mobile-header-bar,
+    body.woocommerce-checkout .mobile-header-bar,
+    body.woocommerce-cart .site-header,
+    body.woocommerce-checkout .site-header {
+        height: 60px !important;
+        padding: 10px 20px !important;
+    }
+}
+
+/* Lock Header Row Padding - Desktop */
+body.woocommerce-cart .custom-global-header .header-row,
+body.woocommerce-checkout .custom-global-header .header-row {
+    padding: 15px 40px !important;
+}
+
+/* Lock Footer Logo Size */
+body.woocommerce-cart .site-footer .footer-logo,
+body.woocommerce-checkout .site-footer .footer-logo {
+    max-width: 120px !important;
+}
+
+/* Lock Footer Padding */
+body.woocommerce-cart .footer-main,
+body.woocommerce-checkout .footer-main {
+    padding: 40px 0 !important;
+}
+
+/* Ensure Footer Grid Consistency */
+body.woocommerce-cart .footer-grid,
+body.woocommerce-checkout .footer-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 40px !important;
+}
+
+@media (max-width: 768px) {
+
+    body.woocommerce-cart .footer-grid,
+    body.woocommerce-checkout .footer-grid {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+}
+
+/* Remove Any WooCommerce Header Overrides */
+body.woocommerce-cart .site-header,
+body.woocommerce-checkout .site-header {
+    background: transparent !important;
+    position: relative !important;
+}
+
+/* Ensure Header Container Width Matches */
+body.woocommerce-cart .custom-global-header .header-container,
+body.woocommerce-checkout .custom-global-header .header-container {
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+}
