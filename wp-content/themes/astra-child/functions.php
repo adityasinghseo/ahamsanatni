@@ -24,6 +24,26 @@ add_action('wp_enqueue_scripts', function () {
         '1.0'
     );
 
+    // 3.1 Cart Redesign CSS
+    if ( is_cart() ) {
+        wp_enqueue_style(
+            'astra-child-cart-redesign',
+            get_stylesheet_directory_uri() . '/assets/css/cart-redesign.css',
+            ['astra-child-custom'],
+            '1.0'
+        );
+    }
+
+    // 3.2 Cart & Checkout Structure Fixes
+    if ( is_cart() || is_checkout() ) {
+        wp_enqueue_style(
+            'astra-child-cart-structure',
+            get_stylesheet_directory_uri() . '/assets/css/cart-checkout-structure.css',
+            ['astra-child-custom'], // Load after custom
+            '1.0'
+        );
+    }
+
     // 4. Pilgrimage Page CSS
     wp_enqueue_style(
         'astra-child-pilgrimage',

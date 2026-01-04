@@ -520,6 +520,12 @@ body.no-scroll {
 
 /* Responsive adjustments */
 @media (max-width: 992px) {
+    .custom-global-header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
     .desktop-header-wrapper {
         display: none;
     }
@@ -3414,8 +3420,9 @@ body.woocommerce-checkout .woocommerce {
 @media (max-width: 992px) {
 
     /* 1. Single Authority for Padding */
-    body.woocommerce-checkout .woocommerce {
-        padding: 24px 20px !important;
+    body.woocommerce-checkout .woocommerce,
+    body.woocommerce-cart .woocommerce {
+        padding: 20px 10px !important;
         box-sizing: border-box !important;
         width: 100% !important;
     }
@@ -3513,10 +3520,13 @@ body.woocommerce-checkout .custom-global-header .logo img {
     }
 }
 
-/* Lock Header Row Padding - Desktop */
-body.woocommerce-cart .custom-global-header .header-row,
-body.woocommerce-checkout .custom-global-header .header-row {
-    padding: 15px 40px !important;
+@media (min-width: 993px) {
+
+    /* Lock Header Row Padding - Desktop */
+    body.woocommerce-cart .custom-global-header .header-row,
+    body.woocommerce-checkout .custom-global-header .header-row {
+        padding: 15px 40px !important;
+    }
 }
 
 /* Lock Footer Logo Size */
@@ -3549,10 +3559,24 @@ body.woocommerce-checkout .footer-grid {
 }
 
 /* Remove Any WooCommerce Header Overrides */
-body.woocommerce-cart .site-header,
-body.woocommerce-checkout .site-header {
-    background: transparent !important;
-    position: relative !important;
+@media (min-width: 993px) {
+
+    body.woocommerce-cart .site-header,
+    body.woocommerce-checkout .site-header {
+        background: transparent !important;
+        position: relative !important;
+    }
+}
+
+@media (max-width: 992px) {
+
+    body.woocommerce-cart .site-header,
+    body.woocommerce-checkout .site-header {
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 1000 !important;
+        width: 100% !important;
+    }
 }
 
 /* Ensure Header Container Width Matches */

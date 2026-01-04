@@ -1,0 +1,326 @@
+/* =========================================
+   WOOCOMMERCE CART PAGE REDESIGN
+   Scope: .woocommerce-cart only
+   ========================================= */
+
+/* 1. Main Container & Layout */
+body.woocommerce-cart .woocommerce {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: var(--font-body, 'Lato', sans-serif);
+    color: var(--text-dark, #333);
+}
+
+/* 2. Page Title (If present inside .woocommerce) */
+body.woocommerce-cart .entry-title {
+    font-family: var(--font-heading, 'Cinzel', serif);
+    color: var(--primary-green, #0f3d2e);
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+}
+
+body.woocommerce-cart .entry-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--gold-accent, #c9a24d);
+    margin: 15px auto 0;
+}
+
+/* 3. Cart Table Styling */
+body.woocommerce-cart .woocommerce-cart-form {
+    margin-bottom: 50px;
+}
+
+body.woocommerce-cart table.shop_table {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+body.woocommerce-cart table.shop_table thead {
+    background-color: var(--primary-green, #0f3d2e);
+    color: #fff;
+}
+
+body.woocommerce-cart table.shop_table th {
+    font-family: var(--font-heading, 'Cinzel', serif);
+    font-weight: 600;
+    padding: 18px 20px;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    border: none;
+}
+
+body.woocommerce-cart table.shop_table td {
+    padding: 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    vertical-align: middle;
+}
+
+/* Product & Thumbnail */
+body.woocommerce-cart table.shop_table td.product-thumbnail img {
+    border-radius: 8px;
+    width: 80px;
+    height: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.woocommerce-cart table.shop_table td.product-name a {
+    color: var(--primary-green, #0f3d2e);
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: 0.3s;
+}
+
+body.woocommerce-cart table.shop_table td.product-name a:hover {
+    color: var(--gold-accent, #c9a24d);
+}
+
+/* Price & Subtotal */
+body.woocommerce-cart table.shop_table td.product-price,
+body.woocommerce-cart table.shop_table td.product-subtotal {
+    font-weight: 600;
+    color: var(--primary-green, #0f3d2e);
+    font-size: 1rem;
+}
+
+/* Quantity Input */
+body.woocommerce-cart .quantity .qty {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px;
+    font-weight: 600;
+    color: var(--primary-green, #0f3d2e);
+    width: 60px;
+}
+
+/* Remove Icon */
+body.woocommerce-cart table.shop_table td.product-remove .remove {
+    color: #ff4757;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+body.woocommerce-cart table.shop_table td.product-remove .remove:hover {
+    background: #ff4757;
+    color: #fff !important;
+}
+
+/* Coupon & Update Cart Actions */
+body.woocommerce-cart table.shop_table td.actions {
+    padding: 25px;
+    background: #fafafa;
+}
+
+body.woocommerce-cart .coupon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+body.woocommerce-cart .coupon .input-text {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 150px;
+}
+
+body.woocommerce-cart button[name="apply_coupon"],
+body.woocommerce-cart button[name="update_cart"] {
+    background-color: transparent;
+    color: var(--primary-green, #0f3d2e);
+    border: 1px solid var(--primary-green, #0f3d2e);
+    padding: 10px 20px;
+    font-family: var(--font-heading, 'Cinzel', serif);
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body.woocommerce-cart button[name="apply_coupon"]:hover,
+body.woocommerce-cart button[name="update_cart"]:hover {
+    background-color: var(--primary-green, #0f3d2e);
+    color: #fff;
+}
+
+/* 4. Cart Totals & Checkout Layout */
+body.woocommerce-cart .cart-collaterals {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+body.woocommerce-cart .cart_totals {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(15, 61, 46, 0.05);
+}
+
+body.woocommerce-cart .cart_totals h2 {
+    font-family: var(--font-heading, 'Cinzel', serif);
+    color: var(--primary-green, #0f3d2e);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--gold-accent, #c9a24d);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+body.woocommerce-cart .cart_totals table.shop_table {
+    box-shadow: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+body.woocommerce-cart .cart_totals table.shop_table th {
+    background: transparent;
+    color: var(--primary-green, #0f3d2e);
+    padding: 15px 0;
+    text-align: left;
+}
+
+body.woocommerce-cart .cart_totals table.shop_table td {
+    padding: 15px 0;
+    text-align: right;
+}
+
+body.woocommerce-cart .wc-proceed-to-checkout {
+    margin-top: 20px;
+}
+
+body.woocommerce-cart .checkout-button {
+    background-color: var(--primary-green, #0f3d2e) !important;
+    color: #fff !important;
+    font-family: var(--font-heading, 'Cinzel', serif);
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 15px 30px;
+    border-radius: 6px;
+    width: 100%;
+    display: block;
+    text-align: center;
+    transition: 0.3s;
+}
+
+body.woocommerce-cart .checkout-button:hover {
+    background-color: var(--gold-accent, #c9a24d) !important;
+    transform: translateY(-2px);
+}
+
+/* 5. Responsive / Mobile Styles */
+@media (max-width: 768px) {
+
+    /* Container Padding */
+    body.woocommerce-cart .woocommerce {
+        padding: 40px 15px;
+        /* Clean mobile spacing */
+    }
+
+    /* Stack Table */
+    body.woocommerce-cart table.shop_table thead {
+        display: none;
+        /* Hide headers on mobile */
+    }
+
+    /* Card View for Items */
+    body.woocommerce-cart table.shop_table tr.cart_item {
+        display: flex;
+        flex-wrap: wrap;
+        border-bottom: 1px solid #eee;
+        padding: 20px 0;
+        position: relative;
+    }
+
+    body.woocommerce-cart table.shop_table td {
+        border: none;
+        padding: 5px 0;
+        display: block;
+        width: 100%;
+        text-align: left;
+        /* Align left for mobile readable */
+    }
+
+    /* Thumbnail & Remove Button Adjustments */
+    body.woocommerce-cart table.shop_table td.product-thumbnail {
+        width: 80px;
+        order: 1;
+    }
+
+    body.woocommerce-cart table.shop_table td.product-name {
+        width: calc(100% - 90px);
+        order: 2;
+        padding-left: 15px;
+        margin-bottom: 5px;
+    }
+
+    body.woocommerce-cart table.shop_table td.product-price {
+        width: 100%;
+        order: 3;
+        font-size: 0.9rem;
+        color: #777;
+    }
+
+    body.woocommerce-cart table.shop_table td.product-quantity {
+        width: auto;
+        order: 4;
+        margin-top: 10px;
+    }
+
+    body.woocommerce-cart table.shop_table td.product-subtotal {
+        width: auto;
+        order: 5;
+        margin-top: 10px;
+        margin-left: auto;
+        font-size: 1.1rem;
+    }
+
+    body.woocommerce-cart table.shop_table td.product-remove {
+        position: absolute;
+        top: 15px;
+        right: 0;
+        width: auto;
+    }
+
+    /* Coupon Form Mobile */
+    body.woocommerce-cart .coupon {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    body.woocommerce-cart .coupon .input-text,
+    body.woocommerce-cart button[name="apply_coupon"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    body.woocommerce-cart button[name="update_cart"] {
+        width: 100%;
+    }
+
+    body.woocommerce-cart .cart-collaterals {
+        padding: 0;
+    }
+
+    body.woocommerce-cart .cart_totals {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+    }
+}
