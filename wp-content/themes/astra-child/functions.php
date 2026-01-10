@@ -70,6 +70,36 @@ add_action('wp_enqueue_scripts', function () {
         );
     }
 
+    // 5.2 Blog Archive CSS (ONLY for blog pages)
+    if ( is_home() || is_archive() && !is_post_type_archive('product') && !is_post_type_archive('yagya') || is_page_template('page-blog.php') ) {
+        wp_enqueue_style(
+            'astra-child-blog',
+            get_stylesheet_directory_uri() . '/assets/css/blog.css',
+            ['astra-child-custom'],
+            '1.0'
+        );
+    }
+
+    // 5.3 Policy Pages CSS (ONLY for policy page templates)
+    if ( is_page_template('page-privacy-policy.php') || is_page_template('page-terms-conditions.php') || is_page_template('page-refund-policy.php') ) {
+        wp_enqueue_style(
+            'astra-child-policy-pages',
+            get_stylesheet_directory_uri() . '/assets/css/policy-pages.css',
+            ['astra-child-custom'],
+            '1.0'
+        );
+    }
+
+    // 5.4 Single Post CSS (ONLY for single blog posts)
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') ) {
+        wp_enqueue_style(
+            'astra-child-single-post',
+            get_stylesheet_directory_uri() . '/assets/css/single-post.css',
+            ['astra-child-custom'],
+            '1.0'
+        );
+    }
+
     // 6. FontAwesome (for Icons)
     wp_enqueue_style( 'font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css' );
 
@@ -111,6 +141,56 @@ add_filter( 'astra_the_title_enabled', function( $enabled ) {
         return false;
     }
     return $enabled;
+});
+
+/**
+ * Force Full Width Layout on Single Blog Posts
+ * This removes the default Astra container and enables our custom card design.
+ */
+add_filter( 'astra_content_layout', function( $layout ) {
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') ) {
+        return 'page-builder';
+    }
+    return $layout;
+}, 20);
+
+add_filter( 'astra_get_content_layout', function( $layout ) {
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') ) {
+        return 'page-builder';
+    }
+    return $layout;
+}, 20);
+
+// Remove default title on single blog posts (we have our own in the template)
+add_filter( 'astra_the_title_enabled', function( $enabled ) {
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') ) {
+        return false;
+    }
+    return $enabled;
+}, 20);
+
+/**
+ * Automatically assign Blog Post Detail Template to all blog posts
+ * This bypasses Astra's default single.php template
+ */
+add_filter( 'template_include', function( $template ) {
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') && get_post_type() === 'post' ) {
+        $custom_template = locate_template( 'template-blog-post-detail.php' );
+        if ( $custom_template ) {
+            return $custom_template;
+        }
+    }
+    return $template;
+}, 99);
+
+/**
+ * Add custom body class to blog post detail pages for isolated CSS targeting
+ */
+add_filter( 'body_class', function( $classes ) {
+    if ( is_single() && !is_singular('product') && !is_singular('yagya') && get_post_type() === 'post' ) {
+        $classes[] = 'blog-post-detail-page';
+    }
+    return $classes;
 });
 
 /**

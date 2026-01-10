@@ -20,7 +20,7 @@ $post_id = get_the_ID();
 // =================================================================
 
 $yagya_subtitle     = get_post_meta( $post_id, 'yagya_subtitle', true ) ?: 'Those who perform Yagya attain peace';
-$hero_bg_url        = get_the_post_thumbnail_url( $post_id, 'full' ) ?: 'http://aham-sanatani.local/wp-content/uploads/2025/12/yagyas.webp';
+$hero_bg_url        = get_the_post_thumbnail_url( $post_id, 'full' ) ?: '/wp-content/uploads/2025/12/yagyas.webp';
 $yagya_description  = get_post_meta( $post_id, 'yagya_description', true ) ?: 'Join us for this auspicious Yagya performed with strict Vedic rituals by experienced Brahmins. Sankalpa performed in your name ensures that you receive the complete spiritual fruit of the sacrifice, bringing peace, prosperity, and divine protection to your family.';
 
 // Key Info Cards
@@ -186,7 +186,7 @@ if (empty($seva_options)) {
                 
                 if ($related_query->have_posts()) :
                     while ($related_query->have_posts()) : $related_query->the_post();
-                        $rel_img = get_the_post_thumbnail_url(get_the_ID(), 'medium') ?: 'http://aham-sanatani.local/wp-content/uploads/2025/12/yagyas.webp';
+                        $rel_img = get_the_post_thumbnail_url(get_the_ID(), 'medium') ?: '/wp-content/uploads/2025/12/yagyas.webp';
                         $rel_date = get_post_meta(get_the_ID(), 'yagya_date', true);
                         ?>
                         <div class="related-card">

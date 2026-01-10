@@ -15,7 +15,7 @@ get_header(); ?>
         <div class="container h-100 flex-center">
             <div class="about-hero-content text-center fade-in-up">
                 <span class="sub-heading">We'd Love to Hear From You</span>
-                <h1>Connect with <br>Aham Sanatani</h1>
+                <h1>Connect with <br>Ahem Sanatani</h1>
                 <div class="hero-divider"></div>
             </div>
         </div>

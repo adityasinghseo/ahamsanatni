@@ -13,7 +13,7 @@ get_header();
     
     <!-- Hero Section -->
     <section class="hero-section">
-        <div class="hero-bg" style="background-image: url('http://aham-sanatani.local/wp-content/uploads/2025/12/hero-banner.webp');">
+        <div class="hero-bg" style="background-image: url('/wp-content/uploads/2026/01/hero-banner-scaled.webp');">
             <!-- If the image has text built-in, we leave this empty. -->
         </div>
     </section>
@@ -89,10 +89,7 @@ get_header();
             <div class="promo-content">
                 <h2>Make Every Puja More Divine —<br>With Fresh Flowers & Pure Fragrance.</h2>
                 <div class="promo-video-wrapper">
-                     <video class="promo-video" autoplay muted loop playsinline>
-                         <source src="http://aham-sanatani.local/wp-content/uploads/2025/12/Create_a_gentle_202512041317-1.mp4" type="video/mp4">
-                         Your browser does not support the video tag.
-                     </video>
+                     <img src="/wp-content/uploads/2026/01/ChatGPT-Image-Jan-10-2026-10_57_00-AM.png" alt="Divine Puja" class="promo-image">
                 </div>
             </div>
         </div>
@@ -111,22 +108,22 @@ get_header();
                     array(
                         'name' => 'Incense Fragrance',
                         'link' => home_url( '/product-category/incense-fragrance/' ),
-                        'img'  => 'http://aham-sanatani.local/wp-content/uploads/2025/12/dhoop.webp',
+                        'img'  => '/wp-content/uploads/2025/12/dhoop.webp',
                     ),
                     array(
                         'name' => 'Puja Essentials',
                         'link' => home_url( '/product-category/puja-essentials/' ),
-                        'img'  => 'http://aham-sanatani.local/wp-content/uploads/2025/12/pujatem.webp',
+                        'img'  => '/wp-content/uploads/2025/12/pujatem.webp',
                     ),
                     array(
                         'name' => 'Religious Items',
                         'link' => home_url( '/product-category/religious-items/' ),
-                        'img'  => 'http://aham-sanatani.local/wp-content/uploads/2025/12/pujasankh.webp',
+                        'img'  => '/wp-content/uploads/2025/12/pujasankh.webp',
                     ),
                     array(
                         'name' => 'Ritual Items',
                         'link' => home_url( '/product-category/ritual-items/' ),
-                        'img'  => 'http://aham-sanatani.local/wp-content/uploads/2025/12/flower.webp',
+                        'img'  => '/wp-content/uploads/2025/12/flower.webp',
                     ),
                 );
 
@@ -188,21 +185,21 @@ get_header();
             <div class="services-grid">
                 <!-- Service 1: Yajna & Sanskar -->
                 <div class="service-card-new">
-                    <div class="service-image" style="background-image: url('https://test2.clickstraight.com/wp-content/uploads/2025/12/ChatGPT-Image-Dec-29-2025-07_37_58-PM.png');"></div>
+                    <div class="service-image" style="background-image: url('wp-content/uploads/2026/01/yagya.webp');"></div>
                     <div class="service-content">
                         <h3>Yajna & Sanskar Services</h3>
                         <p>Perform traditional Vedic rituals with authentic guidance. Our experienced pandits conduct sacred ceremonies including Rudra Abhishek, Satyanarayan Katha, Griha Pravesh, and other important sanskars with complete devotion and proper Vedic procedures.</p>
-                        <a href="#" class="btn-service">Book Now</a>
+                        <a href="/yagya-page-url/" class="btn-service">Book Now</a>
                     </div>
                 </div>
 
                 <!-- Service 2: Pilgrimage & Yatra -->
                 <div class="service-card-new">
-                    <div class="service-image" style="background-image: url('https://test2.clickstraight.com/wp-content/uploads/2025/12/ChatGPT-Image-Dec-29-2025-07_41_36-PM.png');"></div>
+                    <div class="service-image" style="background-image: url('/wp-content/uploads/2026/01/yatra.png');"></div>
                     <div class="service-content">
                         <h3>Pilgrimage & Yatra Services</h3>
                         <p>Embark on spiritual journeys to sacred destinations. We organize well-planned yatras to Chardham, Kashi, Ayodhya, and other holy places with comfortable arrangements, experienced guides, and complete spiritual support for a divine experience.</p>
-                        <a href="#" class="btn-service">Book Now</a>
+                        <a href="/yatra/" class="btn-service">Book Now</a>
                     </div>
                 </div>
             </div>
@@ -220,7 +217,7 @@ get_header();
                  <a href="/shop" class="btn-cta">Shop Now <i class="fas fa-arrow-right"></i></a>
              </div>
              <div class="cta-decoration">
-                 <img src="http://aham-sanatani.local/wp-content/uploads/2025/12/calltoaction.webp" alt="Special Offer" class="cta-product-image">
+                 <img src="/wp-content/uploads/2025/12/calltoaction.webp" alt="Special Offer" class="cta-product-image">
              </div>
          </div>
     </section>

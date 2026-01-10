@@ -1,0 +1,652 @@
+/* =========================================
+   SINGLE BLOG POST STYLES
+   ISOLATED WITH .blog-post-detail-page CLASS
+   ========================================= */
+
+/* Force Full Width and Center Alignment - ONLY for Blog Post Detail Pages */
+body.blog-post-detail-page .site-content,
+body.blog-post-detail-page #primary,
+body.blog-post-detail-page .content-area,
+body.blog-post-detail-page main,
+body.blog-post-detail-page .ast-container,
+body.blog-post-detail-page .site-content>.ast-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+}
+
+/* Remove any grid/column/offset constraints */
+body.blog-post-detail-page .site-content,
+body.blog-post-detail-page #primary {
+    grid-column: 1 / -1 !important;
+    -ms-grid-column: 1 !important;
+    -ms-grid-column-span: 12 !important;
+}
+
+/* Hide all Astra default post elements */
+body.blog-post-detail-page .entry-header,
+body.blog-post-detail-page .ast-single-post>.entry-content,
+body.blog-post-detail-page article.post>.entry-header,
+body.blog-post-detail-page article.post>.post-thumbnail,
+body.blog-post-detail-page article.post>.entry-content:not(.single-post-wrapper) {
+    display: none !important;
+}
+
+/* Ensure our wrapper is visible and full width */
+body.blog-post-detail-page .single-post-wrapper {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+/* Single Post Wrapper - Centered Container */
+body.blog-post-detail-page .single-post-wrapper {
+    padding: 60px 0 80px;
+    background: transparent;
+}
+
+body.blog-post-detail-page .single-post-wrapper .container {
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    padding: 0 40px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Single Post Card Container - Properly Centered */
+body.blog-post-detail-page .single-post-card {
+    max-width: 900px !important;
+    margin: 0 auto 40px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   1. POST HEADER CARD
+   ========================================= */
+
+body.blog-post-detail-page .post-header-card {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+body.blog-post-detail-page .post-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--primary-green);
+    margin: 0 0 20px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+body.blog-post-detail-page .post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-size: 0.95rem;
+    color: #777;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+body.blog-post-detail-page .post-meta span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+body.blog-post-detail-page .post-meta i {
+    color: var(--gold-accent);
+    font-size: 0.9rem;
+}
+
+body.blog-post-detail-page .post-meta .post-category a {
+    color: var(--primary-green);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+body.blog-post-detail-page .post-meta .post-category a:hover {
+    color: var(--gold-accent);
+}
+
+/* =========================================
+   2. FEATURED IMAGE CARD
+   ========================================= */
+
+body.blog-post-detail-page .post-featured-image-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+body.blog-post-detail-page .post-featured-image {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+/* =========================================
+   3. POST CONTENT CARD
+   ========================================= */
+
+body.blog-post-detail-page .post-content-card {
+    background: #fff;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.post-content-card h1,
+.post-content-card h2,
+.post-content-card h3,
+.post-content-card h4,
+.post-content-card h5,
+.post-content-card h6 {
+    font-family: var(--font-heading);
+    color: var(--primary-green);
+    margin-top: 30px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.post-content-card h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--gold-accent);
+    padding-bottom: 10px;
+}
+
+.post-content-card h3 {
+    font-size: 1.5rem;
+}
+
+.post-content-card h4 {
+    font-size: 1.25rem;
+}
+
+.post-content-card p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.post-content-card ul,
+.post-content-card ol {
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.post-content-card li {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.post-content-card a {
+    color: var(--primary-green);
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.post-content-card a:hover {
+    color: var(--gold-accent);
+}
+
+.post-content-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin: 30px 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.post-content-card blockquote {
+    border-left: 4px solid var(--gold-accent);
+    padding-left: 25px;
+    margin: 30px 0;
+    font-style: italic;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.post-content-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+}
+
+.post-content-card table th,
+.post-content-card table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.post-content-card table th {
+    background: var(--primary-green);
+    color: #fff;
+    font-weight: 600;
+}
+
+.post-content-card table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* Page Links */
+.page-links {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    font-weight: 600;
+}
+
+.page-links a {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 0 5px;
+    background: var(--primary-green);
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.page-links a:hover {
+    background: var(--gold-accent);
+}
+
+/* =========================================
+   4. POST TAGS CARD
+   ========================================= */
+
+.post-tags-card {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tags-label {
+    font-weight: 600;
+    color: var(--primary-green);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tags-label i {
+    color: var(--gold-accent);
+}
+
+.tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags-list a {
+    display: inline-block;
+    padding: 6px 15px;
+    background: #f5f5f5;
+    color: var(--primary-green);
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.tags-list a:hover {
+    background: var(--primary-green);
+    color: #fff;
+    border-color: var(--primary-green);
+}
+
+/* =========================================
+   5. COMMENTS CARD
+   ========================================= */
+
+.comments-card {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    width: 100%;
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.comments-card .comments-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--primary-green);
+    margin: 0 0 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--gold-accent);
+}
+
+.comments-card .comment-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px;
+}
+
+.comments-card .comment {
+    padding: 25px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+    border-radius: 15px;
+    border-left: 3px solid var(--gold-accent);
+}
+
+.comments-card .comment-author {
+    font-weight: 600;
+    color: var(--primary-green);
+    margin-bottom: 5px;
+}
+
+.comments-card .comment-metadata {
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.comments-card .comment-content p {
+    margin: 0;
+    line-height: 1.7;
+    color: #333;
+}
+
+.comments-card .reply {
+    margin-top: 10px;
+}
+
+.comments-card .reply a {
+    font-size: 0.9rem;
+    color: var(--primary-green);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.comments-card .reply a:hover {
+    color: var(--gold-accent);
+}
+
+/* Comment Form */
+.comments-card .comment-respond {
+    margin-top: 40px;
+}
+
+.comments-card .comment-reply-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+.comments-card .comment-form input[type="text"],
+.comments-card .comment-form input[type="email"],
+.comments-card .comment-form input[type="url"],
+.comments-card .comment-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.comments-card .comment-form input:focus,
+.comments-card .comment-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-green);
+}
+
+.comments-card .comment-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.comments-card .comment-form .submit {
+    background: var(--primary-green);
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.comments-card .comment-form .submit:hover {
+    background: var(--gold-accent);
+    color: var(--primary-green);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   6. RELATED POSTS SECTION
+   ========================================= */
+
+.related-posts-section {
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.related-posts-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.related-posts-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--gold-accent);
+}
+
+.related-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.related-post-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.related-post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.related-post-image {
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.related-post-image a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.related-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.related-post-card:hover .related-thumbnail {
+    transform: scale(1.05);
+}
+
+.related-post-content {
+    padding: 20px;
+}
+
+.related-post-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    margin: 0 0 10px;
+    line-height: 1.3;
+}
+
+.related-post-title a {
+    color: var(--primary-green);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.related-post-title a:hover {
+    color: var(--gold-accent);
+}
+
+.related-post-meta {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.related-post-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.related-post-meta i {
+    color: var(--gold-accent);
+}
+
+/* =========================================
+   RESPONSIVE STYLES
+   ========================================= */
+
+/* Tablet and below (≤ 992px) */
+@media (max-width: 992px) {
+    .single-post-wrapper .container {
+        padding: 0 30px;
+    }
+
+    .post-header-card,
+    .post-content-card,
+    .comments-card {
+        padding: 35px 40px;
+    }
+
+    .post-title {
+        font-size: 2rem;
+    }
+
+    .related-posts-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Mobile (≤ 768px) */
+@media (max-width: 768px) {
+    .single-post-wrapper .container {
+        padding: 0 20px;
+    }
+
+    .post-header-card,
+    .post-content-card,
+    .comments-card {
+        padding: 30px 25px;
+    }
+
+    .post-title {
+        font-size: 1.75rem;
+    }
+
+    .post-meta {
+        gap: 15px;
+    }
+
+    .post-content-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .post-content-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .post-content-card p,
+    .post-content-card li {
+        font-size: 1rem;
+    }
+
+    .related-posts-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .post-tags-card {
+        padding: 20px;
+    }
+}
+
+/* Extra small devices (≤ 480px) */
+@media (max-width: 480px) {
+    .single-post-wrapper .container {
+        padding: 0 15px;
+    }
+
+    .post-header-card,
+    .post-content-card,
+    .comments-card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .post-title {
+        font-size: 1.5rem;
+    }
+
+    .post-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .post-featured-image-card {
+        padding: 15px;
+    }
+
+    .related-posts-title {
+        font-size: 1.5rem;
+    }
+}

@@ -43,7 +43,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             <!-- Center: Logo -->
             <div class="mobile-center">
                 <a href="<?php echo esc_url( home_url( '/' ) ); ?>">
-                    <img src="http://aham-sanatani.local/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Aham Sanatani" class="mobile-logo">
+                    <img src="/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Aham Sanatani" class="mobile-logo">
                 </a>
             </div>
 
@@ -77,14 +77,12 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <ul class="mobile-nav-list">
                         <li><a href="<?php echo home_url('/'); ?>">Home</a></li>
                         <li><a href="<?php echo home_url('/shop'); ?>">Shop</a></li>
+                        <li><a href="<?php echo home_url('/product-category/phool-essentials'); ?>">Phool Essentials</a></li>
+                        <li><a href="<?php echo home_url('/product-category/puja-essentials/'); ?>">Puja Essentials</a></li>
+                        <li><a href="<?php echo home_url('/yagya-page-url/'); ?>">Book Yagya</a></li>
+                        <li><a href="<?php echo home_url('/yatra/'); ?>">Book Yatra</a></li>
+                        <li><a href="<?php echo home_url('/blog'); ?>">Blog</a></li>
                         <li><a href="<?php echo home_url('/about'); ?>">About</a></li>
-                        <li class="menu-item-has-children">
-                            <a href="#">Booking</a>
-                            <ul class="sub-menu">
-                                <li><a href="<?php echo home_url('/yagya-page-url/'); ?>">Book Yagya</a></li>
-                                <li><a href="<?php echo home_url('/yatra/'); ?>">Book Yatra</a></li>
-                            </ul>
-                        </li>
                         <li><a href="<?php echo home_url('/contact'); ?>">Contact</a></li>
                     </ul>
                 <?php endif; ?>
@@ -102,15 +100,15 @@ if ( ! defined( 'ABSPATH' ) ) {
                     
                     <!-- Social Icons -->
                     <div class="header-socials">
-                        <a href="#" class="social-icon insta"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/ahemsanatani/" class="social-icon insta"><i class="fab fa-instagram"></i></a>
                         <a href="#" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon yt"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.youtube.com/@ahemsanatani" class="social-icon yt"><i class="fab fa-youtube"></i></a>
                     </div>
 
                     <!-- Logo -->
                     <div class="site-branding">
                         <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-                            <img src="http://aham-sanatani.local/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Aham Sanatani" class="custom-logo">
+                            <img src="/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Aham Sanatani" class="custom-logo">
                         </a>
                     </div>
 
@@ -142,18 +140,13 @@ if ( ! defined( 'ABSPATH' ) ) {
                         <?php if ( ! has_nav_menu( 'primary' ) ) : ?>
                         <ul id="primary-menu" class="menu">
                             <li><a href="<?php echo home_url('/'); ?>">Home</a></li>
-                            <li><a href="<?php echo home_url('/about'); ?>">About</a></li>
                             <li><a href="<?php echo home_url('/shop'); ?>">Shop</a></li>
-                            <li><a href="<?php echo home_url('/product-category/puja-essentials'); ?>">Puja Essentials</a></li>
-                            <li><a href="<?php echo home_url('/product-category/ritual-items'); ?>">Ritual Items</a></li>
-                            <li class="menu-item-has-children">
-                                <a href="#">Booking</a>
-                                <ul class="sub-menu">
-                                    <li><a href="<?php echo home_url('/yagya-page-url/'); ?>">Book Yagya</a></li>
-                                    <li><a href="<?php echo home_url('/yatra/'); ?>">Book Yatra</a></li>
-                                </ul>
-                            </li>
-                            <li><a href="<?php echo home_url('/'); ?>">Blog</a></li>
+                            <li><a href="<?php echo home_url('/product-category/phool-essentials'); ?>">Phool Essentials</a></li>
+                            <li><a href="<?php echo home_url('/product-category/puja-essentials/'); ?>">Puja Essentials</a></li>
+                            <li><a href="<?php echo home_url('/yagya-page-url/'); ?>">Book Yagya</a></li>
+                            <li><a href="<?php echo home_url('/yatra/'); ?>">Book Yatra</a></li>
+                            <li><a href="<?php echo home_url('/blog-2'); ?>">Blog</a></li>
+                            <li><a href="<?php echo home_url('/about'); ?>">About</a></li>
                             <li><a href="<?php echo home_url('/contact'); ?>">Contact</a></li>
                         </ul>
                         <?php endif; ?>

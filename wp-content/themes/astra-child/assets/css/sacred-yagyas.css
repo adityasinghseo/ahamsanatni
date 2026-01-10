@@ -53,6 +53,8 @@
     transition: transform 0.3s ease;
     height: 100%;
     border: 1px solid rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
 }
 
 .yajna-service-card:hover {
@@ -60,15 +62,23 @@
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
 }
 
+.yajna-card-img {
+    flex-shrink: 0;
+}
+
 .yajna-image-placeholder {
     width: 100%;
     aspect-ratio: 4/3;
     background-color: #f0f0f0;
+    flex-shrink: 0;
 }
 
 .yajna-card-content {
     padding: 25px;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .yajna-card-content h3 {
@@ -83,6 +93,7 @@
     font-size: 0.95rem;
     color: #666;
     margin-bottom: 20px;
+    flex-grow: 1;
 }
 
 .yajna-btn {

@@ -42,6 +42,9 @@
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .yatra-card:hover {
@@ -54,6 +57,7 @@
     aspect-ratio: 4/3;
     background-color: #f0f0f0;
     overflow: hidden;
+    flex-shrink: 0;
 }
 
 .yatra-card-img {
@@ -77,6 +81,9 @@
 .yatra-card-content {
     padding: 20px;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .yatra-card-title {
@@ -92,6 +99,7 @@
     color: #666;
     line-height: 1.6;
     margin-bottom: 20px;
+    flex-grow: 1;
 }
 
 .yatra-book-btn {
@@ -149,6 +157,6 @@
 
 /* Hero Background Override for Pilgrimage Page */
 .yatra-page-hero {
-    background: url('http://aham-sanatani.local/wp-content/uploads/2025/12/yatrabackgroundimg.webp') no-repeat center center fixed !important;
+    background: url('/wp-content/uploads/2025/12/yatrabackgroundimg.webp') no-repeat center center fixed !important;
     background-size: cover !important;
 }

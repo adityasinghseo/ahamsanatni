@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             <div class="footer-grid">
                 <!-- Column 1: Logo & About -->
                 <div class="footer-col footer-brand">
-                    <img src="http://aham-sanatani.local/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Aham Sanatani" class="footer-logo">
+                    <img src="/wp-content/uploads/2025/12/logoahamsanatani.webp" alt="Ahem Snatani" class="footer-logo">
                     <p>Our puja essentials are purity-tested, ethically sourced, and certified for authentic spiritual use.</p>
                 </div>
 
@@ -63,7 +63,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     <div class="footer-bottom">
         <div class="container footer-bottom-inner">
             <div class="copyright-text">
-                <p>Copyright © 2025 | Aham Sanatani</p>
+                <p>Copyright © 2025 | Ahem Sanatani</p>
             </div>
         </div>
     </div>
@@ -72,7 +72,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- Floating/Fixed Chat Widget Area -->
 <div class="footer-chat-widget">
     <div class="chat-badge">Need Help? <strong>Chat with us</strong></div>
-    <a href="https://wa.me/" class="whatsapp-float" target="_blank">
+    <a href="https://wa.me/917302660155?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-whatsapp"></i>
     </a>
 </div>

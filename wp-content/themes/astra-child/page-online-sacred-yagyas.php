@@ -14,7 +14,6 @@ get_header(); ?>
     <div class="about-hero-overlay"></div>
     <div class="container h-100 flex-center">
         <div class="about-hero-content text-center fade-in-up">
-            <span class="sub-heading">ONLINE SACRED YAGYAS</span>
             <h1>Online Sacred Yagyas</h1>
             <p class="lead-text text-white" style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; line-height: 1.6; opacity: 0.9;">Experience the Divine Power of Online Yagya</p>
             <div class="hero-divider"></div>
@@ -46,14 +45,19 @@ get_header(); ?>
                         'All Sanskars'
                     );
 
-                    foreach ($services as $service) : ?>
+                    foreach ($services as $service) : 
+                        // WhatsApp number and message
+                        $whatsapp_number = '917302660155'; // Format: country code + number without spaces or special characters
+                        $whatsapp_message = urlencode( 'Hello, I am interested in booking ' . $service . '. Please provide more details.' );
+                        $whatsapp_link = 'https://wa.me/' . $whatsapp_number . '?text=' . $whatsapp_message;
+                    ?>
                         <div class="swiper-slide">
                             <div class="yajna-service-card">
-                                <img src="http://aham-sanatani.local/wp-content/uploads/2025/12/yajanaimg.webp" alt="<?php echo esc_attr($service); ?>" class="yajna-card-img" style="width: 100%; height: 200px; object-fit: cover;">
+                                <img src="/wp-content/uploads/2025/12/yajanaimg.webp" alt="<?php echo esc_attr($service); ?>" class="yajna-card-img" style="width: 100%; height: 200px; object-fit: cover;">
                                 <div class="yajna-card-content">
                                     <h3><?php echo esc_html($service); ?></h3>
                                     <p class="yajna-desc">Vedic rituals for peace and prosperity.</p>
-                                    <a href="#" class="yajna-btn">Book Now</a>
+                                    <a href="<?php echo esc_url( $whatsapp_link ); ?>" class="yajna-btn" target="_blank" rel="noopener noreferrer">Book Now</a>
                                 </div>
                             </div>
                         </div>
