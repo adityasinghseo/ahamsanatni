@@ -25,12 +25,9 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <h3>Website</h3>
                     <ul>
                         <li><a href="/">Home</a></li>
-                        <li><a href="/about">About</a></li>
-                        <li><a href="/shop">Shop</a></li>
-                        <li><a href="/product-category">Puja Essentials</a></li>
-                        <li><a href="/product-category">Ritual Items</a></li>
-                        <li><a href="/blog">Blog</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/shop/">Shop</a></li>
+                        <li><a href="/product-category/puja-essentials/">Puja Essentials</a></li>
+                        <li><a href="/product-category/phool-essentials/">Phool Essentials</a></li>
                     </ul>
                 </div>
 
@@ -38,10 +35,9 @@ if ( ! defined( 'ABSPATH' ) ) {
                 <div class="footer-col">
                     <h3>Quick Links</h3>
                     <ul>
-                        <li><a href="/about">Know More About Us</a></li>
-                        <li><a href="/visit-store">Visit Store</a></li>
-                        <li><a href="/contact">Let's Connect</a></li>
-                        <li><a href="/locate-stores">Locate Stores</a></li>
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/blog-2/">Blog</a></li>
+                        <li><a href="/contact/">Contact</a></li>
                     </ul>
                 </div>
 
@@ -49,10 +45,9 @@ if ( ! defined( 'ABSPATH' ) ) {
                 <div class="footer-col">
                     <h3>Site Links</h3>
                     <ul>
-                        <li><a href="/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/shipping-details">Shipping Details</a></li>
-                        <li><a href="/offers">Offers Coupons</a></li>
-                        <li><a href="/terms-conditions">Terms & Conditions</a></li>
+                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/refund_returns/">Refund Policy</a></li>
+                        <li><a href="/terms-conditions/">Terms & Conditions</a></li>
                     </ul>
                 </div>
             </div>

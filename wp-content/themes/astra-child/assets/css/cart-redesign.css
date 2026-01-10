@@ -22,15 +22,6 @@ body.woocommerce-cart .entry-title {
     position: relative;
 }
 
-body.woocommerce-cart .entry-title::after {
-    content: '';
-    display: block;
-    width: 60px;
-    height: 3px;
-    background: var(--gold-accent, #c9a24d);
-    margin: 15px auto 0;
-}
-
 /* 3. Cart Table Styling */
 body.woocommerce-cart .woocommerce-cart-form {
     margin-bottom: 50px;
